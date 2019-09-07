@@ -16,5 +16,5 @@ with the ability to operate 24/7, wharehouse efficiency is increased and labour 
 
 system is capable of building 2 mixed pallets every 15 minutes.
 
-Designed so multiple units can work side by side 
+Designed so multiple units can work side by side or safety integrated
 
